@@ -33,5 +33,25 @@ How to contribute to this addon.
 
 <br/>
 
+## Manifest
+
+-   `index.json` lists each material and model file  
+    with its UUID, license, size and SHA-256.
+
+-   After you add or change a file, run:
+
+    ```sh
+    python tools/build_index.py
+    ```
+
+-   Commit `index.json` with your change.  
+    The CI fails if `index.json` is not current.
+
+-   FreeCAD Commons uses the paths in `index.json`.  
+    Do not move the `Resources/Materials` or  
+    `Resources/Models` folders without an issue first.
+
+<br/>
+
 
 [uv]: https://docs.astral.sh/uv/
