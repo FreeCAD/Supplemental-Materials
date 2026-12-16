@@ -43,9 +43,9 @@
       "name": "Copper-102",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-102.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3964,
-      "sha256": "0522fddb27699468f480018f4a9753fb5ace079c5dda22601f804fcaabf25a81",
-      "license": "LGPL-2.0-or-later",
+      "size": 4029,
+      "sha256": "1970a9c3b3f29195873d8ad6ff8addec33d9ce05b6661d1f6f5217c05a9dc00f",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -54,9 +54,9 @@
       "name": "Copper-122a",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-122a.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3895,
-      "sha256": "a403bda35b64be5196d74dccd06898da61c667eaa352909affe80bf990f78fbd",
-      "license": "LGPL-2.0-or-later",
+      "size": 3960,
+      "sha256": "f56e9040158cca3ed9e02bab2e442367645b120edbae838b036502f2a17bd852",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -65,9 +65,9 @@
       "name": "Copper-122b",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-122b.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3846,
-      "sha256": "7f0d58fab6da8622cc84b61d941766466a9cc3a7c58d0af847e965e7f8b2fd16",
-      "license": "LGPL-2.0-or-later",
+      "size": 3911,
+      "sha256": "3fb883f8f0361c66190cb28447b097bda6b87033b33a88a90dbef6f194f433d1",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -76,9 +76,9 @@
       "name": "Copper-150",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-150.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3784,
-      "sha256": "a5de622b82211dbaeebc222fe2efa5c4a4a673179844cd94dfca533add6a7229",
-      "license": "LGPL-2.0-or-later",
+      "size": 3849,
+      "sha256": "a2ecf65f0848f424a3e89adfcab632829d1c9dc104d309c6a243cfffb6851474",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -87,9 +87,9 @@
       "name": "Copper-220",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-220.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3853,
-      "sha256": "4a4a5e3d411b51a1933a22f0adb4677cbe3e8badd76069c12ecf7e4b9749933a",
-      "license": "LGPL-2.0-or-later",
+      "size": 3918,
+      "sha256": "9da1146e66b6064d9ae68f317bc6cbbe2349b39f98231ecb6a3470a33e42ce0c",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -98,9 +98,9 @@
       "name": "Copper-230",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-230.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3845,
-      "sha256": "f448107a34e1d577d3598228c0bbc85168921b79d3c424dd6fb0c936636ea156",
-      "license": "LGPL-2.0-or-later",
+      "size": 3910,
+      "sha256": "72bd6e214bde2bb094f475b392bc1bca291448fda03dd25f17ef421687fb6d53",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -109,9 +109,9 @@
       "name": "Copper-443",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-443.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3914,
-      "sha256": "37e7b9af106a73025f629b5568917eafd0285ef5661fe13de8502da9017509e4",
-      "license": "LGPL-2.0-or-later",
+      "size": 3979,
+      "sha256": "45234682118bf64b7f39aa95675b84a66f7b9b20687f2868909a579e0345671b",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -120,9 +120,9 @@
       "name": "Copper-464",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-464.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3836,
-      "sha256": "abb56e72a71695fabb920e662e0a28ba7716862aea77f3852fadd96e3e5ee8a1",
-      "license": "LGPL-2.0-or-later",
+      "size": 3901,
+      "sha256": "dcf27d94400b4f787a829de932c492102a01084f5d409367c505fe321f10b2e1",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -131,9 +131,9 @@
       "name": "Copper-510",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-510.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3812,
-      "sha256": "d42dc60e4f936d8d0ecd98608b8d9c26bde85fdf049da55b38a3ce28ebc2faae",
-      "license": "LGPL-2.0-or-later",
+      "size": 3878,
+      "sha256": "6e440738305b0566631da36c18eba1f0ad400dacea56a595bee8dcebea59222e",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -142,9 +142,9 @@
       "name": "Copper-614",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-614.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3727,
-      "sha256": "3957d03a3452ff0120b59686b9ed2c98afe40caa5b40f5cb89575c8354a773d4",
-      "license": "LGPL-2.0-or-later",
+      "size": 3794,
+      "sha256": "855f54405f4a07e74136cc865c3d1d576ac6499eed53ae492f481462046b7243",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -153,9 +153,9 @@
       "name": "Copper-647",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-647.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3440,
-      "sha256": "5371acfbe5d09d89a6480d83c9e47f75835f3112993455efd75e5c39e7751f79",
-      "license": "LGPL-2.0-or-later",
+      "size": 3505,
+      "sha256": "3cb51ffcaa9bc69a714e1fa6423c2728c755d8adcfec941cea86771e8086ddd9",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -164,9 +164,9 @@
       "name": "Copper-655",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-655.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3763,
-      "sha256": "34ff6bf7cc14a9eb0ea879d003e462de3a3de8c2d4f5035110203ddb988120de",
-      "license": "LGPL-2.0-or-later",
+      "size": 3828,
+      "sha256": "986f1cf252f3322aa146b65dd18ebc65c2c30e6234493918f860e3bd7a7a1ede",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -175,9 +175,9 @@
       "name": "Copper-706",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-706.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3754,
-      "sha256": "fb622d45e20be497635c12199dbdb21247e282461e2f67444910ee39b2ee28cb",
-      "license": "LGPL-2.0-or-later",
+      "size": 3819,
+      "sha256": "7b5a8d388bdae59f85c1ef73ce0bf6d62ae93ea929b68ed024b7142409bfb503",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -186,9 +186,9 @@
       "name": "Copper-715",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-715.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3811,
-      "sha256": "2035c3d83452ff4e13fe84f2266bfb90621b5b653f99ff52c25d6d1b5ce1df0c",
-      "license": "LGPL-2.0-or-later",
+      "size": 3876,
+      "sha256": "6fd0a5b0e704cea4bfcdf850f70dcaf7a7746ccecde4b4764df785da3db7e0e9",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -197,9 +197,9 @@
       "name": "Copper-955",
       "file": "freecad/Supplemental_Materials/Resources/Materials/Physical/Metal/Copper/Copper-955.FCMat",
       "category": "Physical/Metal/Copper",
-      "size": 3953,
-      "sha256": "43eebdc481c44cbc33d74e4ca88bc068715265b8c92e803d47d4f1df37383db2",
-      "license": "LGPL-2.0-or-later",
+      "size": 4018,
+      "sha256": "b863db8a6020133b0e37247279b751dd2f6fc78dd181b26fa7e64c6e97205b53",
+      "license": "LGPL-2.1-or-later",
       "author": "Joe Da Silva"
     },
     {
@@ -406,8 +406,8 @@
       "name": "Toughness",
       "file": "freecad/Supplemental_Materials/Resources/Models/Physical/Toughness.yml",
       "category": "Physical",
-      "size": 2597,
-      "sha256": "2bc6693190fa6fd33812da35e3c8faac7f5d19480175c080ef4314f356b83b6b",
+      "size": 2977,
+      "sha256": "ebdb03aa88db6758ab3176618a5bcdaf258677ffdfd3a2847dd49b6074c54a8b",
       "license": "LGPL-2.0-or-later",
       "author": ""
     },
@@ -417,8 +417,8 @@
       "name": "ToughnessArrays",
       "file": "freecad/Supplemental_Materials/Resources/Models/Physical/ToughnessArrays.yml",
       "category": "Physical",
-      "size": 2768,
-      "sha256": "10d77390a7235c9b297ebf7a714d1c60880e44843ba98c9eb69e08f1412cc445",
+      "size": 3184,
+      "sha256": "758827af4f08678f607dad6ea1b827293f9036dc2376696db2f02f1f1c7485d2",
       "license": "LGPL-2.0-or-later",
       "author": ""
     }

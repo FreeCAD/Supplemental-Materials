@@ -8,13 +8,15 @@
 >   Some sources, such as [MatWeb](https://matweb.com/) allow you to use the information for personal use but do not allow redistribution.  
 >   → _**DO NOT**_ add materials where the source materials do not allow redistribution.
 >   
->   In many cases the source materials are not the original references. Refer to those as they often have more permissive license conditions.
+>   In many cases the source materials are not the original references. For example, some material is based on other materials and may indicate their sources in places like footnotes or other ways. Refer to the originals as they often have more permissive license conditions.
+
 
 ## Adding a new material
 
 * Clone the repository
 * Create a new branch in your local repository
 * Add your material
+* Before making a final commit, run the provided Python IndexBuilder (command: `python tools/build_index.py`)
 * Create a Pull Request to have your changes reviewed and accepted
 
 ## Tips for creating a good material
